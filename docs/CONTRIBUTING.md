@@ -209,6 +209,12 @@ domain content, not project changelog, and should stay.
 
 ---
 
+## Form of address in German texts
+
+German user-facing text (README_DE, guides, `_DE` documents, UI strings) addresses the reader informally with "du". Technical and legal passages that do not address the reader directly stay neutral. Quoted material (for example a standard medical recommendation) keeps its original wording.
+
+---
+
 ## Personal case examples
 
 Don't narrate real personal health events as motivating examples or
