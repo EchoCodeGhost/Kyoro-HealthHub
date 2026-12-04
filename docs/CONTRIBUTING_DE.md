@@ -192,6 +192,12 @@ fachlicher Inhalt, kein Projekt-Changelog, und bleiben.
 
 ---
 
+## Anrede in deutschen Texten
+
+Deutsche Texte für Nutzer:innen (README_DE, Anleitungen, `_DE`-Dokumente, UI-Texte) sprechen die Leserin oder den Leser mit „du" an. Technische und juristische Passagen, die niemanden direkt ansprechen, bleiben neutral. Zitiertes Material (zum Beispiel eine übliche ärztliche Empfehlung) behält seinen Wortlaut.
+
+---
+
 ## Persönliche Fallbeispiele
 
 Keine echten persönlichen Gesundheitsereignisse als motivierendes Beispiel
